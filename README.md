@@ -42,7 +42,11 @@ An interactive dashboard was developed using PivotTables, PivotCharts, and slice
 
 ## 6. Dashboard Preview
 
-![Sales Dashboard](sales-dashboard.png)
+
+
+### Sales Performance Dashboard
+
+![Sales Performance Dashboard](sales-dashboard.png)
 
 ## 7. My Contribution
 
